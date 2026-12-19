@@ -322,6 +322,16 @@
                 font-size: 1.5em;
             }
         }
+        .blog-container-thin {
+            font-family:'Times New Roman', Times, serif;
+            background: linear-gradient(to bottom, rgba(23, 5, 96, 0.765), rgba(176, 45, 22, 0.553));
+            color: rgb(219, 211, 72);
+            margin: 1% 30% 10% 30%;
+            border-radius: 10px;
+            p::first-line {
+                font-size: 1.5em;
+            }
+        }
         #engagement-article-1 {
             width: 40%;
         }
